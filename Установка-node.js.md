@@ -12,21 +12,21 @@ npm -v
 ```
 _следовательно далее по этой инструкции ничего не нужно делать_    
 
-_Если вывод выше указанных комманд примерно такой_    
+_Если вывод выше указанных команд примерно такой_    
 ```
 > bash: node: command not found
 ```
 _то node.js не установлен и инструкция ниже имеет смысл_    
 
 ## :desktop_computer: Ubuntu
-В терминале выполняем 2 комманды:
+В терминале выполняем 2 команды:
 ```
 curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -
 sudo apt-get install -y nodejs
 ```
 
 ## :desktop_computer: Mac OS X
-В терминале выполняем комманду:
+В терминале выполняем команду:
 ```
 curl "https://nodejs.org/dist/latest/node-${VERSION:-$(wget \
 -qO- https://nodejs.org/dist/latest/ | sed -nE \
